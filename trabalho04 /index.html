@@ -1,1 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineVibe - Perguntas Frequentes</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #000000;
+      color: #ffffff;
+      font-family: 'Helvetica Neue', Segoe UI, Roboto, Ubuntu, sans-serif;
+    }
 
+    .brand-logo {
+      color: #e50914;
+      font-weight: 800;
+      letter-spacing: 1px;
+      font-size: 1.8rem;
+      text-transform: uppercase;
+    }
+
+    .cinevibe-accordion .accordion-item {
+      background-color: #2d2d2d;
+      border: none;
+      margin-bottom: 8px;
+    }
+
+    .cinevibe-accordion .accordion-button {
+      background-color: #2d2d2d;
+      color: #ffffff;
+      font-size: 1.3rem;
+      padding: 22px;
+      box-shadow: none !important;
+      transition: background-color 0.25s ease;
+    }
+
+    .cinevibe-accordion .accordion-button:hover {
+      background-color: #414141;
+    }
+
+    .cinevibe-accordion .accordion-button:not(.collapsed) {
+      background-color: #2d2d2d;
+      color: #ffffff;
+    }
+
+    
+    .cinevibe-accordion .accordion-button::after {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='white'%3E%3Cpath d='M17 17V3H19V17H33V19H19V33H17V19H3V17H17Z'/%3E%3C/svg%3E");
+      width: 26px;
+      height: 26px;
+      background-size: 26px;
+      transition: transform 0.25s ease;
+    }
+
+    .cinevibe-accordion .accordion-button:not(.collapsed)::after {
+      transform: rotate(45deg);
+    }
+
+    .cinevibe-accordion .accordion-body {
+      background-color: #2d2d2d;
+      color: #ffffff;
+      font-size: 1.2rem;
+      line-height: 1.45;
+      padding: 22px;
+      border-top: 1px solid #000000;
+    }
+
+    .btn-cinevibe {
+      background-color: #e50914;
+      color: #ffffff;
+      font-weight: 600;
+      border: none;
+    }
+
+    .btn-cinevibe:hover {
+      background-color: #c11119;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container py-5" style="max-width: 920px;">
+    <div class="mb-4">
+      <span class="brand-logo">CineVibe</span>
+    </div>
+
+    <h2 class="fw-bold mb-4">Perguntas frequentes</h2>
+
+    <div class="accordion accordion-flush cinevibe-accordion" id="accordionFaq">
+      
+      
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta1" aria-expanded="true" aria-controls="pergunta1">
+            1. O que é a CineVibe?
+          </button>
+        </h2>
+        <div id="pergunta1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+          <div class="accordion-body">
+            A CineVibe é uma plataforma de streaming sob demanda com filmes, séries e animações em alta definição para assistir em qualquer dispositivo conectado à internet.
+          </div>
+        </div>
+      </div>
+
+            <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">
+            2. Quanto custa a assinatura?
+          </button>
+        </h2>
+        <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+          <div class="accordion-body">
+            Os planos da CineVibe começam em R$ 19,90 por mês no plano Básico e vão até R$ 49,90 no plano Ultra 4K, sem fidelidade ou taxas extras.
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">
+            3. Em quais aparelhos posso assistir?
+          </button>
+        </h2>
+        <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+          <div class="accordion-body">
+            Você pode assistir pelo navegador no computador ou pelos aplicativos para Smart TVs, smartphones Android e iOS, tablets e consoles, além de baixar episódios para ver offline.
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta4" aria-expanded="false" aria-controls="pergunta4">
+            4. Como funciona o cancelamento?
+          </button>
+        </h2>
+        <div id="pergunta4" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+          <div class="accordion-body">
+            Você pode cancelar ou pausar sua assinatura online a qualquer momento, com apenas dois cliques e sem cobrança de multa.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  
+    <div class="text-center mt-5">
+      <p class="fs-5 mb-3">Pronto para assistir? Informe seu e-mail para criar ou reativar sua conta.</p>
+      <form class="row g-2 justify-content-center mx-auto" style="max-width: 600px;" onsubmit="event.preventDefault();">
+        <div class="col-12 col-sm-8">
+          <input type="email" class="form-control form-control-lg bg-dark text-white border-secondary" placeholder="Seu melhor e-mail" required>
+        </div>
+        <div class="col-12 col-sm-4 d-grid">
+          <button type="submit" class="btn btn-lg btn-cinevibe">Começar &gt;</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
